@@ -10,7 +10,7 @@ A minimal browser-based kaleidoscope artwork for Prism Drift Studio. A WebGL fra
 ## Project structure
 
 ```text
-.
+Kaleidoscope/
 ├── assets/                     # Images and local font files
 │   ├── fonts/                  # Mazius Display font and its license
 │   │   ├── License_OFL.txt
