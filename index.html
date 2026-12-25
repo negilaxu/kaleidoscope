@@ -5,24 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Kaleidoscope</title>
     <link rel="stylesheet" href="style.css" />
+    <script src="https://kit.fontawesome.com/ce9aff37fa.js" crossorigin="anonymous"></script>
   </head>
   <body>
     <div class="canvas-holder">
       <canvas></canvas>
     </div>
 
-    <div class="info">
+    <main class="info">
       <header>
         <h1>Lauren Cate Smith</h1>
-        <p>Photographer of kaleidoscopic images</p>
+        <p>Photographer creating kaleidoscopic imagery</p>
       </header>
 
-      <nav>
-        <a href="#">Instagram</a>
-        <a href="#">Unsplash</a>
-        <a href="#">500px</a>
+      <nav aria-label="Social profiles">
+        <a href="#">
+          <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          <span>Instagram</span>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-unsplash" aria-hidden="true"></i>
+          <span>Unsplash</span>
+        </a>
+        <a href="#">
+          <i class="fa-brands fa-500px" aria-hidden="true"></i>
+          <span>500px</span>
+        </a>
       </nav>
-    </div>
+    </main>
 
     <script src="./js/glslcanvas.min.js"></script>
     <script src="./js/frag.js"></script>
