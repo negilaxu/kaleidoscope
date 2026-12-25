@@ -23,25 +23,30 @@ body {
   color: #11111a;
 }
 
-div {
-  &.info {
-    position: fixed;
-    top: clamp(16px, 5vh, 48px);
-    right: clamp(16px, 4vw, 48px);
-    bottom: clamp(16px, 5vh, 48px);
-    width: min(320px, calc(100vw - 32px));
-    overflow-y: auto;
-    background-color: #ffffff;
-    padding: 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
+.info {
+  position: fixed;
+  top: clamp(16px, 5vh, 48px);
+  right: clamp(16px, 4vw, 48px);
+  bottom: clamp(16px, 5vh, 48px);
+  width: min(320px, calc(100vw - 32px));
+  overflow-y: auto;
+  background-color: #ffffff;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
 
   h1 {
-    font-size: 56px;
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
     font-style: italic;
-    line-height: 1.1;
+    line-height: 1.05;
+  }
+
+  header p {
+    margin-top: 16px;
+    color: #55515b;
+    font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+    line-height: 1.35;
   }
 
   nav {
@@ -51,6 +56,14 @@ div {
     a {
       color: #0044ff;
       text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    i {
+      width: 1.25em;
+      text-align: center;
     }
   }
 }
