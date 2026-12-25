@@ -9,11 +9,13 @@ const calcSize = function () {
   let size = Math.max(wh, ww);
   canvas.width = size * dpi;
   canvas.height = size * dpi;
-  canvas.style.width = size = "px";
+  canvas.style.width = size + "px";
   canvas.style.height = size + "px";
 };
 
 calcSize();
+
+window.addEventListener("resize", () => calcSize());
 
 sandbox.load(frag);
 sandbox.setUniform("image", "./assets/img/trails.jpg");
